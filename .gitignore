@@ -1,0 +1,17 @@
+# Local .terraform directories
+**/.terraform/*
+.terraform/*
+.terraform/**
+
+# .tfstate files
+*.tfstate
+**/.tfstate.*
+**/.tfstate.backup*
+accounts/dev/us-east-1/ecs_rds_nextjs_project/terraform.tfstate.backup
+accounts/dev/us-east-1/SG/terraform.tfstate.backup
+accounts/dev/us-east-1/VPC/terraform.tfstate.backup
+accounts/dev/us-east-1/VPC_EP/terraform.tfstate.backup
+
+*.exe
+*.zip
+*.bin
